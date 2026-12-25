@@ -1,0 +1,10 @@
+name: FinGuard CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pre-ci:
+    uses: beindustryfit/.github/.github/workflows/finguard-pre-ci.yml@main
